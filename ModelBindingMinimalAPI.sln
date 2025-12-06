@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelBindingMinimalAPI", "ModelBindingMinimalAPI.csproj", "{7BD184D8-CFA6-4D08-8CE0-3BE578AD954E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BD184D8-CFA6-4D08-8CE0-3BE578AD954E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BD184D8-CFA6-4D08-8CE0-3BE578AD954E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BD184D8-CFA6-4D08-8CE0-3BE578AD954E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BD184D8-CFA6-4D08-8CE0-3BE578AD954E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E247D06D-51D2-4C2D-9604-AA5E69F30AF8}
+	EndGlobalSection
+EndGlobal
